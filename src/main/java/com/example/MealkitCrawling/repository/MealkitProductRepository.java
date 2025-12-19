@@ -20,3 +20,6 @@ public interface MealkitProductRepository extends JpaRepository<MealkitProduct, 
     boolean existsByProductNo(Long productNo);
 
 }
+
+// JPA 쿼리 메서드 작성법
+// [동작키워드] + By + [필드명] + [조건키워드]

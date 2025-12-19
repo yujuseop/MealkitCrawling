@@ -5,6 +5,8 @@ import lombok.Data;
 
 import java.time.LocalDateTime;
 
+// 데이터 베이스에 저장할 데이터 내용
+// 제품 기본 정보, 상세정보, 첫 구매 할인가 내용이 포함됨
 @Entity
 @Table(name = "mealkit_products")
 @Data
